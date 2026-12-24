@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>そろばんだな 表と文をきれいにコピー | そろばんだな</title>
+<meta name="description" content="ウェブの表を、値を崩さず表計算へ。文章は書式なしやMarkdownで。">
+<link rel="canonical" href="https://korocoding.github.io/sorobandana/ja/copy-tables-and-text.html">
+<link rel="alternate" hreflang="en" href="https://korocoding.github.io/sorobandana/copy-tables-and-text.html">
+<link rel="alternate" hreflang="ja" href="https://korocoding.github.io/sorobandana/ja/copy-tables-and-text.html">
+<meta property="og:title" content="そろばんだな 表と文をきれいにコピー">
+<meta property="og:description" content="ウェブの表を、値を崩さず表計算へ。文章は書式なしやMarkdownで。">
+<meta property="og:image" content="https://korocoding.github.io/sorobandana/images/copy-tables-and-text-ja-1.png">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="clean-copy">
+<a class="skip" href="#main">本文へ進む</a>
+<header><a class="brand" href="index.html"><img src="../icon.svg" alt="" width="28" height="28">そろばんだな</a><nav><a href="support.html">使い方の相談・連絡</a><a href="../copy-tables-and-text.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="main">
+<p class="crumb"><a href="index.html">道具の一覧</a></p>
+<section class="intro"><h1><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9zM7 5H5v15h14V5h-2M8.500 12h7M8.500 16h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>表と文をきれいにコピー</span></h1><p class="short">ウェブの表を、値を崩さず表計算へ。文章は書式なしやMarkdownで。</p><p>ウェブの表を表計算に貼ると、番号の先頭の0が消えたり、「1-2」が日付に変わったりします。この拡張機能は、そうした値に「文字」の印を付けてコピーするので、元の値のまま貼れます。</p><p class="soon">まだストアにはありません。公開したら、ここにリンクを載せます。</p></section>
+<section class="shots" aria-label="画面の例"><img src="../images/copy-tables-and-text-ja-1.png" width="1280" height="800" alt="ページの表の一覧と、「Excel用にコピー」「スプレッドシート用」のボタン"><img src="../images/copy-tables-and-text-ja-2.png" width="1280" height="800" alt="左は007が7に、1-2が日付に変わった表。右はどちらも元のままの表" loading="lazy"><img src="../images/copy-tables-and-text-ja-3.png" width="1280" height="800" alt="左に記事、右にそのMarkdownのコピー" loading="lazy"></section>
+<div class="body"><section><h2>表</h2><ul><li>ページの表を一覧にします。指すと枠で示します。「Excel用にコピー」か「スプレッドシート用」を選んでください。必要な印が違うため、ボタンを分けています。</li><li>先頭の0、範囲、長い番号、「SEPT2」のような記号を文字として渡します。普通の数は数のままです。</li><li>結合したセルを同じ値で埋めるので、並べ替えや絞り込みができます。埋めない設定もあります。</li><li>隠れたセルは写しません。[1] のような注の番号も外せます。</li><li>CSVで保存したり、Markdownの表としてコピーしたりできます。</li></ul></section>
+<section><h2>文章</h2><ul><li>選んだ文章を、書式なしか、Markdown（見出し、箇条書き、表、コード、数式）でコピーします。</li><li>ページの題名とリンクを付けられます。閲覧日も付けられます。</li><li>ページの本文を、ひと押しでMarkdownにします。</li><li>リンクから、よくある追跡用の印を外します。</li></ul></section>
+<p>ボタン、右クリック、キーで使えます。書式なしは Alt+Shift+C、Markdownは Alt+Shift+M です。</p>
+<section><h2>外へ送りません</h2><ul><li>登録もサーバーも追跡もありません。コピーした内容をどこにも送りません。</li><li>使ったページだけで動きます。</li></ul></section>
+<section><h2>ご注意</h2><ul><li>Excelでは、ふつうの貼り付け（Ctrl+V）で貼ってください。「文字だけ」の貼り付けでは印が落ち、値が変わることがあります。</li><li>スプレッドシート用のコピーは、007 のような値の頭に ' を付けます。Googleスプレッドシートでは隠れますが、ほかのアプリでは見えます。</li><li>CSVには「文字」の印を付けられません。CSVを表計算で直接開くと、0や範囲の値が変わることがあります。その時は「コピー」を使ってください。CSVでは、式に見える値の頭に安全のため ' を付けます。</li><li>画像の表は読めません。下へ動かすと行が増えるページは、読み込み済みの行だけを写します。</li><li>数式は、ページに元のTeXが入っている時だけ写せます。</li><li>ブラウザーの設定画面、拡張機能のストア、PDFの表示画面では使えません。</li></ul></section>
+<p>すべての機能を無料で使えます。この版に有料の機能はありません。MicrosoftやGoogleが作った物、認めた物ではありません。</p>
+<p class="links"><a href="copy-tables-and-text-privacy.html">個人情報の扱い</a><a href="support.html">使い方の相談・連絡</a></p></div>
+</main>
+<footer><p>Microsoft、Google、GitHubが作った物、認めた物ではありません。それぞれの名前は各社の物です。</p><p><a href="support.html">使い方の相談・連絡</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+name: Question or bug report / 質問・不具合
+description: Everyone can read this. Leave out private things. / 誰でも読めます。個人的なことは書かないでください。
+body:
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Tool / 道具
+      options:
+        - Copy Tables and Text / 表と文をきれいにコピー
+        - Tidy Before Print / 印刷の前に整える
+        - Tab Safety Copies / タブの控え
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Version of the tool, and your browser / 道具の版と、お使いのブラウザー
+      placeholder: "1.0.0, Microsoft Edge 143"
+  - type: textarea
+    id: what
+    attributes:
+      label: What you did, what you expected, what happened / したこと、期待したこと、起きたこと
+    validations:
+      required: true
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send / 送る前に
+      options:
+        - label: I left out names, passwords, private addresses and saved tab files. / 名前、パスワード、人に見せないアドレス、保存したタブのファイルは載せていません。
+          required: true
